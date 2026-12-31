@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "name": "ChatGPT for Quote Generation",
+    "description": "Use custom prompts to generate accurate cleaning quotes from job details in seconds.",
+    "category": "Quoting & Sales",
+    "url": "https://chat.openai.com"
+  },
+  {
+    "id": "2",
+    "name": "AI Scheduling Assistants",
+    "description": "Tools that optimize cleaner routes and send automated appointment reminders.",
+    "category": "Operations",
+    "url": "https://www.google.com/search?q=AI+scheduling+for+cleaning+businesses"
+  },
+  {
+    "id": "3",
+    "name": "Review Response Generators",
+    "description": "Draft professional responses to Google and Angi reviews while maintaining brand voice.",
+    "category": "Reputation",
+    "url": "https://www.google.com/search?q=AI+review+response+tools"
+  }
+]
