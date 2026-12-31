@@ -1,5 +1,3 @@
-import './globals.css';
-
 export const metadata = {
   title: 'Cleaning AI Tools Directory',
   description: 'AI tools, prompts, and playbooks for cleaning and home-services businesses. Updated autonomously.',
@@ -8,6 +6,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <script src="https://cdn.tailwindcss.com"></script>
+      </head>
       <body className="bg-gray-50 text-gray-900 min-h-screen">
         <header className="bg-blue-600 text-white p-6">
           <h1 className="text-3xl font-bold">Cleaning AI Tools Directory</h1>
